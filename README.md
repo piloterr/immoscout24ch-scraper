@@ -204,7 +204,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[]` | object[] |  |
 | `results[].id` | string |  |
 | `results[].url` | string |  |
-| `results[].floor` | object |  |
+| `results[].floor` | null |  |
 | `results[].price` | integer |  |
 | `results[].rooms` | number |  |
 | `results[].title` | string |  |
@@ -217,13 +217,13 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].bathrooms` | integer |  |
 | `results[].image_url` | string |  |
 | `results[].longitude` | number |  |
-| `results[].price_net` | object |  |
+| `results[].price_net` | null |  |
 | `results[].categories` | string[] |  |
 | `results[].created_at` | string |  |
 | `results[].offer_type` | string |  |
 | `results[].year_built` | integer |  |
 | `results[].description` | string |  |
-| `results[].extra_costs` | object |  |
+| `results[].extra_costs` | null |  |
 | `results[].postal_code` | string |  |
 | `results[].living_space` | integer |  |
 
