@@ -14,7 +14,7 @@ Use it for property price monitoring, market analytics, investment sourcing or r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [ImmoScout24 Switzerland Search API](#immoscout24-switzerland-search-api) | `/v2/immoscout24ch/search` | 2 | Search ImmoScout24.ch listings by city or search URL and retrieve the CHF price, rooms, living area, and address. Property pages are not available. |
+| [ImmoScout24 Switzerland Search API](#immoscout24-switzerland-search-api) | `/v2/immoscout24ch/search` | 200 | Search ImmoScout24.ch listings by city or search URL and retrieve the CHF price, rooms, living area, and address. Property pages are not available. |
 
 ## Table of contents
 
@@ -46,7 +46,7 @@ pip install requests        # Python
 
 Search ImmoScout24.ch listings by city or search URL and retrieve the CHF price, rooms, living area, and address. Property pages are not available.
 
-`GET | POST https://api.piloterr.com/v2/immoscout24ch/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/immoscout24ch/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -269,7 +269,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/immoscout24ch/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/immoscout24ch/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the ImmoScout24.ch API return?
 
