@@ -8,13 +8,13 @@
 
 The **Piloterr ImmoScout24.ch Scraper API** lets you extract public data from ImmoScout24.ch as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **ImmoScout24 Switzerland Search API** — Search ImmoScout24.ch listings by city or search URL and retrieve the CHF price, rooms, living area, and address.
+- **ImmoScout24 Switzerland Search API** — ImmoScout24 Switzerland search API: search rental and sale listings by city or search URL, with CHF price, rooms, living area and address.
 
 Use it for property price monitoring, market analytics, investment sourcing or rental yield models.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [ImmoScout24 Switzerland Search API](#immoscout24-switzerland-search-api) | `/v2/immoscout24ch/search` | 200 | Search ImmoScout24.ch listings by city or search URL and retrieve the CHF price, rooms, living area, and address. Property pages are not available. |
+| [ImmoScout24 Switzerland Search API](#immoscout24-switzerland-search-api) | `/v2/immoscout24ch/search` | 200 | ImmoScout24 Switzerland search API |
 
 ## Table of contents
 
@@ -44,7 +44,7 @@ pip install requests        # Python
 
 ## ImmoScout24 Switzerland Search API
 
-Search ImmoScout24.ch listings by city or search URL and retrieve the CHF price, rooms, living area, and address. Property pages are not available.
+ImmoScout24 Switzerland search API: search rental and sale listings by city or search URL, with CHF price, rooms, living area and address.
 
 `GET | POST https://api.piloterr.com/v2/immoscout24ch/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
